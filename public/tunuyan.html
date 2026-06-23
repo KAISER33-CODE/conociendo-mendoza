@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tunuyán - Conociendo Mendoza</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+    function verificarRespuesta(indexSeleccionada) {
+        const correcta = 1;
+        const opciones = document.querySelectorAll('.opcion');
+        const msj = document.getElementById('resultado-quiz');
+        
+        opciones.forEach((opc, idx) => {
+            opc.classList.remove('correcta', 'incorrecta');
+            if(idx === correcta) {
+                opc.classList.add('correcta');
+            } else if (idx === indexSeleccionada) {
+                opc.classList.add('incorrecta');
+            }
+            opc.style.pointerEvents = 'none';
+        });
+
+        if(indexSeleccionada === correcta) {
+            msj.innerHTML = "<span style='color:green; font-weight:bold;'>¡Correcto! 🎉</span>";
+        } else {
+            msj.innerHTML = "<span style='color:red; font-weight:bold;'>Incorrecto.</span> La respuesta era: Lugar alto";
+        }
+    }
+    </script>
+</head>
+<body>
+    <div class="banner">
+        <div class="contenido">
+            <div class="logo">M</div>
+            <div>
+                <div class="titulo">Descubrí Mendoza</div>
+                <div class="subtitulo">Historia, Cultura y tradición</div>
+            </div>
+        </div>
+        <div class="botones">
+            <a href="index.html" class="link">Mapa de Mendoza</a>
+            <a href="lineadetiempo.html" class="link">Línea de tiempo</a>
+            <a href="gastronomia.html" class="link">Gastronomía</a>
+        </div>
+    </div>
+    <div style="padding: 20px;">
+        <a href="index.html" class="atajo">← Volver al inicio</a>
+    </div>
+    <div class="departamento">
+        <div class="nombre">Tunuyán</div>
+        <div class="descripcion">Conocé la historia y cultura de este departamento mendocino</div>
+    </div>
+
+    <div class="seccion">
+        <div class="titulo">Historia</div>
+        <div class="subtitulo" style="text-align: left; margin-top: 10px;">Tunuyán es parte del prestigioso Valle de Uco. Su nombre proviene del vocablo mapuche que significa 'lugar alto'. Es reconocido por sus viñedos de altura y paisajes andinos.</div>
+    </div>
+
+    <div class="seccion">
+        <div class="titulo">Personajes destacados</div>
+        
+            <div class="persona">
+                <strong style="font-size: 1.5rem; color: #1f039c;">Colonos del Valle de Uco</strong>
+                <div class="subtitulo" style="text-align: left; margin-top: 5px;">Pioneros vitivinícolas de la región</div>
+            </div>
+        
+    </div>
+
+    <div class="seccion">
+        <div class="titulo">Datos Interesantes</div>
+        <ul class="lista">
+            <li>Parte del Valle de Uco, zona vitivinícola de altura</li><li>Cercano a la Reserva Natural Manzano Histórico</li><li>Producción de vinos de altísima calidad</li>
+        </ul>
+    </div>
+
+    <div class="seccion quiz-container">
+        <div class="titulo" style="margin-bottom: 20px;">Quiz (Opcional)</div>
+        <div class="pregunta" style="font-size: 1.2rem; font-weight: bold; margin-bottom: 15px;">
+            ¿Qué significa 'Tunuyán' en lengua mapuche?
+        </div>
+        <div class="opciones">
+            <div class="opcion" onclick="verificarRespuesta(0)">Río grande</div><div class="opcion" onclick="verificarRespuesta(1)">Lugar alto</div><div class="opcion" onclick="verificarRespuesta(2)">Valle hermoso</div><div class="opcion" onclick="verificarRespuesta(3)">Tierra fértil</div>
+        </div>
+        <div id="resultado-quiz" style="margin-top: 15px; font-size: 1.2rem; text-align: center;"></div>
+    </div>
+
+    <footer>
+        <div class="footer">
+            <div class="textofooter">© 2026 Descubrí Mendoza - Educación e Historia Provincial</div>
+        </div>
+    </footer>
+</body>
+</html>

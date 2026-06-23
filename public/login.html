@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Conociendo Mendoza</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Estilos sencillos para centrar el formulario */
+        .contenedor-login {
+            max-width: 400px;
+            margin: 50px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .formulario-login {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .input-login {
+            padding: 12px;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+        .btn-login {
+            background: linear-gradient(to right, rgb(57, 4, 248) 0%, rgb(28, 8, 209) 100%);
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="banner">
+        <div class="contenido">
+            <div class="logo">M</div>
+            <div>
+                <div class="titulo">Descubrí Mendoza</div>
+                <div class="subtitulo">Portal de Acceso</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="contenedor-login">
+        <div class="titulo" style="font-size: 24px; text-align: center;">¡Bienvenido!</div>
+        <div class="subtitulo" style="text-align: center;">Iniciá sesión para ver el mapa</div>
+        
+        <form class="formulario-login" action="/auth" method="POST">
+            <input class="input-login" type="text" name="username" placeholder="Usuario" required>
+            <input class="input-login" type="password" name="password" placeholder="Contraseña" required>
+            <button class="btn-login" type="submit">Ingresar</button>
+        </form>
+        </form>
+        <p style="text-align: center; margin-top: 15px; font-family: Arial; color: #696969;">¿No tenés cuenta? <a href="/registro.html" style="color: rgb(57, 4, 248); font-weight: bold; text-decoration: none;">Registrate acá</a></p>
+    </div>
+
+    <footer>
+        <div class="footer">
+            <div class="textofooter">© 2026 Descubrí Mendoza - Educación e Historia Provincial</div>
+        </div>
+    </footer>
+</body>
+</html>

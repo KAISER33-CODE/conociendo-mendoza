@@ -1,0 +1,201 @@
+body{
+    font-family: Arial;
+    background-color: rgb(208, 205, 230);
+    margin: 0;
+    padding: 20px;
+}
+.banner{
+    background-color: rgb(255, 255, 255);
+    position: sticky;
+    top: 0;
+    padding-left: 0px;
+    padding-right: 0px;
+    margin: 0px;
+    text-align: center;
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.contenido{
+    text-align: center;
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.logo{
+    background-color: rgb(57, 4, 248);
+    color: rgb(255, 255, 255);
+    border-radius: 15px;
+    padding: 20px;
+    font-size: 2rem;
+    margin: 20px;
+}
+.titulo{
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+}
+.subtitulo{
+    color: rgb(105, 105, 105);
+    font-size: 20px;
+}
+.botones{
+    gap: 50px;
+}
+h1{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 50px;
+}
+h2{
+    color: rgb(138, 138, 138);
+    text-align: center;
+    font-size: 20px;
+}
+.enunciado{
+    text-align: center;
+}
+.seccion{
+    padding: 20px;
+    margin: 20px;
+    background-color: rgb(255, 255, 255);
+    border-radius:25px;
+}
+.imagen{
+    text-align: center;
+}
+.section{
+    max-width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    position: center;
+    white-space: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.link{
+    padding: 20px;
+    margin: 20px;
+    gap: 50px;
+    border-radius: 15px;
+    background-color: rgb(255, 255, 255);
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.footer{
+    background-color: rgb(49, 45, 78);
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+.atajo{
+    color: rgb(0, 185, 231);
+    text-decoration: none;
+    font-size: 2rem;
+}
+.departamento{
+    background: linear-gradient(to right, rgb(116, 206, 201)0%, rgb(28, 8, 209)100%);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px;
+    text-align: left;
+}
+.nombre{
+    color: rgb(255, 255, 255);
+    font-size: 3rem;
+    font-weight: bold;
+}
+.descripcion{
+    color: rgb(255, 255, 255);
+    font-size: 1.5rem;
+}
+.persona{
+    background-color: rgb(255, 255, 255);
+    border-left: 5px solid rgb(31, 3, 156);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px;
+    text-align: left;
+}
+.lista{
+    color: rgb(105, 105, 105);
+    font-size: 20px;
+    list-style-type: circle;
+    padding-left:20px;
+    padding-top: 10px;
+}
+.textofooter{
+    color: rgb(255, 255, 255);
+    font-size: 2rem;
+}
+
+/* Quiz Styles */
+.quiz-container { max-width: 800px; margin: 20px auto; }
+.opciones { display: flex; flex-direction: column; gap: 10px; }
+.opcion { 
+    background-color: #f3f4f6; border: 2px solid #e5e7eb; border-radius: 8px; 
+    padding: 15px; cursor: pointer; transition: all 0.2s; font-size: 1.1rem;
+}
+.opcion:hover { border-color: #a855f7; background-color: #f3e8ff; }
+.opcion.correcta { background-color: #dcfce7 !important; border-color: #22c55e !important; }
+.opcion.incorrecta { background-color: #fee2e2 !important; border-color: #ef4444 !important; }
+
+/* Timeline Styles */
+.timeline-container {
+    position: relative;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+.timeline-line {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: linear-gradient(to bottom, #3b82f6, #a855f7, #f59e0b);
+    transform: translateX(-50%);
+}
+.timeline-item {
+    position: relative;
+    width: 50%;
+    margin-bottom: 30px;
+}
+.timeline-item.left { left: 0; padding-right: 40px; box-sizing: border-box; }
+.timeline-item.right { left: 50%; padding-left: 40px; box-sizing: border-box; }
+.timeline-circle {
+    position: absolute;
+    width: 20px; height: 20px;
+    background: #fff; border: 4px solid #0284c7;
+    border-radius: 50%; top: 20px;
+}
+.timeline-item.left .timeline-circle { right: -12px; }
+.timeline-item.right .timeline-circle { left: -12px; }
+.timeline-content {
+    background: #fff; border-radius: 12px; padding: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+.timeline-year {
+    display: inline-block; background: #e0f2fe; color: #0369a1;
+    padding: 5px 15px; border-radius: 20px; font-weight: bold; margin-bottom: 10px;
+}
+.timeline-title { font-size: 1.5rem; font-weight: bold; margin-bottom: 10px; }
+.timeline-desc { color: #4b5563; margin-bottom: 10px; }
+.timeline-imp { background: #fffbeb; padding: 10px; border-radius: 8px; color: #92400e; font-size: 0.9rem; }
+
+/* Gastronomia Styles */
+.gastro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.gastro-card { background: linear-gradient(to bottom right, #faf5ff, #fdf2f8); border-radius: 12px; padding: 20px; }
+.gastro-list { display: flex; flex-direction: column; gap: 15px; }
+.gastro-item { border-left: 4px solid #ef4444; background: #fef2f2; padding: 20px; border-radius: 0 12px 12px 0; }
+.gastro-badge { display: inline-block; background: #fff; border: 1px solid #fca5a5; padding: 5px 10px; border-radius: 20px; font-size: 0.85rem; margin-right: 5px; margin-bottom: 5px; }
+
+@media (max-width: 768px) {
+    .timeline-line { left: 20px; }
+    .timeline-item { width: 100%; left: 0 !important; padding-left: 50px !important; padding-right: 0 !important; }
+    .timeline-circle { left: 8px !important; }
+    .gastro-grid { grid-template-columns: 1fr; }
+}
